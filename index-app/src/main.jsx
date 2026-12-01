@@ -108,31 +108,32 @@ function App() {
 
       <section className="service-section community-offer-section" data-reveal aria-labelledby="community-offer-title">
         <div className="section-heading">
-          <p className="section-label">A SMALL WEBSITE, A BIG START</p>
-          <h2 id="community-offer-title">Have a good idea but need help getting it online?</h2>
-          <p>From time to time, Apokolips will select a few promising ideas and build a small website for the people behind them — with no website-building fee.</p>
+          <p className="section-label">AFFORDABLE WEBSITE DEVELOPMENT</p>
+          <h2 id="community-offer-title">Need a small website? Send us an appeal.</h2>
+          <p>Have an idea, project, or small business that needs a place online? Send an appeal to Apokolips. We may be able to design and build a simple, useful website for you at a reasonable, low cost — based on your needs and budget.</p>
         </div>
         <div className="community-offer-grid">
           <article className="community-offer-card" data-reveal>
-            <span className="community-offer-number">01 / WHO CAN APPLY</span>
-            <h3>People with something useful to share.</h3>
-            <p>Students with a project, a small local business, an independent creator, a teacher, or a community group with a clear purpose are welcome to express interest.</p>
+            <span className="community-offer-number">01 / WHO CAN SEND AN APPEAL</span>
+            <h3>Anyone with a genuine website need.</h3>
+            <p>Students, individuals, freelancers, small businesses, teachers, creators, and community groups can tell us what they need and why.</p>
           </article>
           <article className="community-offer-card" data-reveal>
-            <span className="community-offer-number">02 / WHAT MAY BE INCLUDED</span>
-            <h3>A focused, mobile-friendly website.</h3>
-            <p>Depending on the idea, this may be a simple landing page, personal portfolio, project showcase, service page, or basic community information site.</p>
+            <span className="community-offer-number">02 / WHAT WE CAN BUILD</span>
+            <h3>Simple websites with a clear purpose.</h3>
+            <p>Examples include personal portfolios, small business or service websites, project showcases, landing pages, and basic information websites.</p>
           </article>
           <article className="community-offer-card" data-reveal>
-            <span className="community-offer-number">03 / HOW SELECTION WORKS</span>
-            <h3>Quality and usefulness come first.</h3>
-            <p>Each request is reviewed for its purpose, audience, available content, and practical scope. Only a limited number of projects can be selected, so applying does not guarantee acceptance.</p>
+            <span className="community-offer-number">03 / HOW IT WORKS</span>
+            <h3>Discuss the scope and cost first.</h3>
+            <p>We review each appeal and discuss the requirements, timeline, and estimated price with you before accepting the work. Sending an appeal does not guarantee acceptance.</p>
           </article>
         </div>
         <div className="community-offer-note">
-          <p><strong>Good to know:</strong> The offer covers the agreed small website build only. A custom domain, paid hosting, third-party services, advanced features, and ongoing maintenance are not automatically included; any extra costs or requirements will be discussed before work begins.</p>
-          <a className="community-offer-button" href="https://apokolips.xyz/info.html">Tell us about your idea <span aria-hidden="true">↗</span></a>
+          <p><strong>How to appeal:</strong> Email us with your name, the purpose of the website, the features or pages you need, your preferred timeline, and your approximate budget. We will review your request and reply with the next steps. Domain registration, paid hosting, third-party services, and ongoing maintenance may involve separate costs.</p>
+          <a className="community-offer-button" href="mailto:lakindusathsara65@gmail.com?subject=Website%20Development%20Appeal">Send an Appeal <span aria-hidden="true">↗</span></a>
         </div>
+        <p className="community-offer-email">Appeal email: <a href="mailto:lakindusathsara65@gmail.com">lakindusathsara65@gmail.com</a></p>
       </section>
 
       <section className="service-section access-section" data-reveal aria-labelledby="access-title">
