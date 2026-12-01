@@ -151,3 +151,12 @@
 [data-theme=dark] .community-offer-note strong{color:#9bc3e8}
 [data-theme=dark] .community-offer-button{background:#315f89;border-color:#477ba9}
 @media(max-width:760px){.community-offer-grid{grid-template-columns:1fr}.community-offer-note{align-items:flex-start;flex-direction:column}}
+
+/* Low-cost website appeal CTA */
+.community-offer-email{margin:13px 0 0;color:#68778a;font-size:11px;text-align:right}
+.community-offer-email a{color:#315d85;font-weight:750;text-decoration:none}
+.community-offer-email a:hover{text-decoration:underline}
+.community-offer-button:focus-visible{outline:3px solid #8db5dc;outline-offset:3px}
+[data-theme=dark] .community-offer-email{color:#aab8c6}
+[data-theme=dark] .community-offer-email a{color:#9bc3e8}
+@media(max-width:760px){.community-offer-email{text-align:left}}
