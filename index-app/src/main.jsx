@@ -106,6 +106,35 @@ function App() {
         <p className="plan-disclaimer">Plans cover subdomain services only. Website hosting, storage, and website content management are not included. Applications are reviewed before setup.</p>
       </section>
 
+      <section className="service-section community-offer-section" data-reveal aria-labelledby="community-offer-title">
+        <div className="section-heading">
+          <p className="section-label">A SMALL WEBSITE, A BIG START</p>
+          <h2 id="community-offer-title">Have a good idea but need help getting it online?</h2>
+          <p>From time to time, Apokolips will select a few promising ideas and build a small website for the people behind them — with no website-building fee.</p>
+        </div>
+        <div className="community-offer-grid">
+          <article className="community-offer-card" data-reveal>
+            <span className="community-offer-number">01 / WHO CAN APPLY</span>
+            <h3>People with something useful to share.</h3>
+            <p>Students with a project, a small local business, an independent creator, a teacher, or a community group with a clear purpose are welcome to express interest.</p>
+          </article>
+          <article className="community-offer-card" data-reveal>
+            <span className="community-offer-number">02 / WHAT MAY BE INCLUDED</span>
+            <h3>A focused, mobile-friendly website.</h3>
+            <p>Depending on the idea, this may be a simple landing page, personal portfolio, project showcase, service page, or basic community information site.</p>
+          </article>
+          <article className="community-offer-card" data-reveal>
+            <span className="community-offer-number">03 / HOW SELECTION WORKS</span>
+            <h3>Quality and usefulness come first.</h3>
+            <p>Each request is reviewed for its purpose, audience, available content, and practical scope. Only a limited number of projects can be selected, so applying does not guarantee acceptance.</p>
+          </article>
+        </div>
+        <div className="community-offer-note">
+          <p><strong>Good to know:</strong> The offer covers the agreed small website build only. A custom domain, paid hosting, third-party services, advanced features, and ongoing maintenance are not automatically included; any extra costs or requirements will be discussed before work begins.</p>
+          <a className="community-offer-button" href="https://apokolips.xyz/info.html">Tell us about your idea <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
       <section className="service-section access-section" data-reveal aria-labelledby="access-title">
         <div className="section-heading">
           <p className="section-label">GET STARTED</p>
