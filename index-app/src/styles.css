@@ -128,3 +128,26 @@
 [data-theme=dark] .service-card:hover,[data-theme=dark] .home-plan-card:hover,[data-theme=dark] .access-option:hover{box-shadow:0 10px 26px rgba(0,0,0,.24)}
 @media(max-width:700px){.landing-hero::before{width:150px;height:150px;left:-3%;top:10px}.landing-hero::after{width:100px;height:100px;right:0;bottom:0}}
 @media(prefers-reduced-motion:reduce){[data-reveal],.landing-hero .eyebrow,.landing-hero .intro{opacity:1!important;transform:none!important;animation:none!important;transition:none!important;will-change:auto!important}.landing-hero::before,.landing-hero::after{animation:none!important}.service-card,.audience-item,.home-plan-card,.access-option,.brand,.theme-toggle,.dev-button,.plans-button,.plan-link{transition:none!important}}
+
+
+/* Selected small-website community offer */
+.community-offer-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:27px}
+.community-offer-card{padding:22px;border:1px solid #dce2e9;border-radius:6px;background:#fff;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.community-offer-card:hover{transform:translateY(-4px);border-color:#9bb3ca;box-shadow:0 10px 24px #17345112}
+.community-offer-number{color:#52769a;font-size:10px;font-weight:750;letter-spacing:1px}
+.community-offer-card h3{margin:14px 0 8px;color:#263c55;font-size:15px;line-height:1.45}
+.community-offer-card p,.community-offer-note p{margin:0;color:#68778a;font-size:11px;line-height:1.85}
+.community-offer-note{display:flex;align-items:center;justify-content:space-between;gap:22px;margin-top:16px;padding:20px;border:1px solid #dce2e9;border-radius:6px;background:#f9fbfd}
+.community-offer-note p{max-width:690px}
+.community-offer-note strong{color:#315d85}
+.community-offer-button{display:inline-flex;flex-shrink:0;min-height:42px;align-items:center;justify-content:center;gap:12px;padding:0 17px;border:1px solid #183f68;border-radius:5px;background:#183f68;color:#fff;text-decoration:none;font-size:11px;font-weight:700;transition:background .18s ease,transform .18s ease}
+.community-offer-button:hover{background:#245783;transform:translateY(-2px)}
+.community-offer-button span{font-size:15px}
+[data-theme=dark] .community-offer-card{background:#0a0a0a;border-color:#303b47}
+[data-theme=dark] .community-offer-card h3{color:#e0e9f2}
+[data-theme=dark] .community-offer-card p,[data-theme=dark] .community-offer-note p{color:#aab8c6}
+[data-theme=dark] .community-offer-number{color:#9bb2c9}
+[data-theme=dark] .community-offer-note{background:#0a0a0a;border-color:#303b47}
+[data-theme=dark] .community-offer-note strong{color:#9bc3e8}
+[data-theme=dark] .community-offer-button{background:#315f89;border-color:#477ba9}
+@media(max-width:760px){.community-offer-grid{grid-template-columns:1fr}.community-offer-note{align-items:flex-start;flex-direction:column}}
